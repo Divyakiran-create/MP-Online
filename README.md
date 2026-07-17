@@ -1,6 +1,6 @@
-# My Coding Assignments 👩‍💻
+# My Coding Assignments 
 
-Hey there! 👋 Here are my coding assignments for C# (.NET) and SQL. I've made sure each folder contains a self-contained, runnable solution, along with my comments to explain the logic.
+Hey there!  Here are my coding assignments for C# (.NET) and SQL. I've made sure each folder contains a self-contained, runnable solution, along with my comments to explain the logic.
 
 ## Index
 
@@ -83,4 +83,4 @@ Uses **SQLite** by default (file-based — no server required).
 
 ## Author
 
-Divyakiran Sahoo ✨
+Divyakiran Sahoo 
